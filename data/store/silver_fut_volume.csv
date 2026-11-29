@@ -6661,3 +6661,4 @@ silver_fut_volume,2026-11-24,2026-11-26,82.0,https://query2.finance.yahoo.com/v8
 silver_fut_volume,2026-11-25,2026-11-26,82.0,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1795791536&interval=1d&events=history,2026-11-26
 silver_fut_volume,2026-11-25,2026-11-27,48110.0,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1795877705&interval=1d&events=history,2026-11-27
 silver_fut_volume,2026-11-27,2026-11-28,48110.0,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1795961026&interval=1d&events=history,2026-11-28
+silver_fut_volume,2026-11-27,2026-11-29,98031.0,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1796047559&interval=1d&events=history,2026-11-29
