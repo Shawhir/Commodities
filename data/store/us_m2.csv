@@ -862,6 +862,7 @@ us_m2,2025-12-01,2026-01-25,22355.3,https://fred.stlouisfed.org/graph/fredgraph.
 us_m2,2025-12-01,2026-11-02,22328.8,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
 us_m2,2026-01-01,2026-02-25,22413.4,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-10-09
 us_m2,2026-01-01,2026-11-02,22386.6,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
+us_m2,2026-01-01,2026-11-30,22386.7,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-30
 us_m2,2026-02-01,2026-03-25,22598.7,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-10-09
 us_m2,2026-02-01,2026-11-02,22572.3,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
 us_m2,2026-03-01,2026-04-25,22640.3,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-10-09
@@ -870,10 +871,16 @@ us_m2,2026-04-01,2026-05-25,22756.6,https://fred.stlouisfed.org/graph/fredgraph.
 us_m2,2026-04-01,2026-11-02,22728.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
 us_m2,2026-05-01,2026-06-25,23013.7,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-10-09
 us_m2,2026-05-01,2026-11-02,22980.9,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
+us_m2,2026-05-01,2026-11-30,22980.8,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-30
 us_m2,2026-06-01,2026-07-25,23114.9,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-10-09
 us_m2,2026-06-01,2026-11-02,23077.7,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
+us_m2,2026-06-01,2026-11-30,23077.6,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-30
 us_m2,2026-07-01,2026-08-25,23217.9,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-10-09
 us_m2,2026-07-01,2026-11-02,23177.4,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
+us_m2,2026-07-01,2026-11-30,23177.3,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-30
 us_m2,2026-08-01,2026-09-25,23342.8,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-10-09
 us_m2,2026-08-01,2026-11-02,23300.9,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
+us_m2,2026-08-01,2026-11-30,23300.8,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-30
 us_m2,2026-09-01,2026-10-25,23413.9,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-02
+us_m2,2026-09-01,2026-11-30,23414.3,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-30
+us_m2,2026-10-01,2026-11-25,23532.8,https://fred.stlouisfed.org/graph/fredgraph.csv?id=M2SL,2026-11-30

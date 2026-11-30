@@ -217,7 +217,7 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | us_curve_10y3m | 2026-11 | ok |
 | us_debt_gdp | 2026-04 | stale (243 days) |
 | us_deficit_gdp | 2025-01 | stale (698 days) |
-| us_m2 | 2026-09 | stale (90 days) |
+| us_m2 | 2026-10 | ok |
 | us_payrolls | 2026-10 | stale (60 days) |
 | us_recession | 2026-10 | ok |
 | us_tbill_3m | 2026-10 | stale (60 days) |
