@@ -1113,3 +1113,4 @@ us_tbill_3m,2026-07-01,2026-08-05,3.73,https://fred.stlouisfed.org/graph/fredgra
 us_tbill_3m,2026-08-01,2026-09-05,3.72,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS,2026-10-09
 us_tbill_3m,2026-09-01,2026-10-05,3.94,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS,2026-10-09
 us_tbill_3m,2026-10-01,2026-11-05,4.05,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS,2026-11-03
+us_tbill_3m,2026-11-01,2026-12-05,4.12,https://fred.stlouisfed.org/graph/fredgraph.csv?id=TB3MS,2026-12-01
