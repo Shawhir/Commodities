@@ -3,7 +3,7 @@ cb_gold_monthly,2026-06,2026-07-25,2026-08-14,2026-10-09 15:53:35.472703,receive
 cb_gold_monthly,2026-07,2026-08-25,2026-09-14,2026-10-09 15:53:35.472703,received,
 cb_gold_monthly,2026-08,2026-09-25,2026-10-15,2026-10-09 15:53:35.472703,received,
 cb_gold_monthly,2026-09,2026-10-25,2026-11-14,2026-10-31 10:51:28.283083,received,
-cb_gold_monthly,2026-10,2026-11-25,2026-12-15,,due,
+cb_gold_monthly,2026-10,2026-11-25,2026-12-15,2026-12-02 11:21:22.050680,received,
 cftc_cot,2026-08-04,2026-08-07,2026-08-10,2026-10-08 21:39:54.357959,received,"cftc_gold_mm_net 2026-08-04: 130,766.00, change vs prior +10,971.00, vs 12-period average +19,281.33 (no consensus feed: compared with prior and trend only)"
 cftc_cot,2026-08-11,2026-08-14,2026-08-17,2026-10-08 21:39:54.357959,received,"cftc_gold_mm_net 2026-08-11: 137,662.00, change vs prior +6,896.00, vs 12-period average +23,448.08 (no consensus feed: compared with prior and trend only)"
 cftc_cot,2026-08-18,2026-08-21,2026-08-24,2026-10-08 21:39:54.357959,received,"cftc_gold_mm_net 2026-08-18: 141,648.00, change vs prior +3,986.00, vs 12-period average +23,757.25 (no consensus feed: compared with prior and trend only)"
@@ -29,9 +29,9 @@ fomc,2026-09-16,2026-09-16,2026-09-16,2026-10-08 21:46:05.818621,happened,fed_ta
 fomc,2026-10-28,2026-10-28,2026-10-28,2026-10-28 18:31:10.291537,happened,fed_target_upper: 4.00% to 4.00% (+0 bp)
 gpr,2026-07,2026-08-01,2026-08-15,2026-10-08 21:39:54.357959,received,"gpr_monthly 2026-07-01: 167.87, change vs prior -10.13, vs 12-period average -1.84 (no consensus feed: compared with prior and trend only)"
 gpr,2026-08,2026-09-01,2026-09-15,2026-10-08 21:39:54.357959,received,"gpr_monthly 2026-08-01: 125.75, change vs prior -42.94, vs 12-period average -47.69 (no consensus feed: compared with prior and trend only)"
-gpr,2026-09,2026-10-01,2026-10-15,2026-10-08 21:39:54.357959,received,"gpr_monthly 2026-09-01: 156.37, change vs prior +30.62, vs 12-period average -16.05 (no consensus feed: compared with prior and trend only); gpr_monthly: 4 earlier values revised"
-gpr,2026-10,2026-11-01,2026-11-15,2026-11-02 16:31:12.818542,received,"gpr_monthly 2026-10-01: 159.20, change vs prior +2.84, vs 12-period average -15.68 (no consensus feed: compared with prior and trend only); gpr_monthly: 4 earlier values revised"
-gpr,2026-11,2026-12-01,2026-12-15,2026-12-01 23:42:30.608710,received,"gpr_monthly 2026-11-01: 119.04, change vs prior -40.17, vs 12-period average -56.24 (no consensus feed: compared with prior and trend only); gpr_monthly: 4 earlier values revised"
+gpr,2026-09,2026-10-01,2026-10-15,2026-10-08 21:39:54.357959,received,"gpr_monthly 2026-09-01: 156.37, change vs prior +30.62, vs 12-period average -16.05 (no consensus feed: compared with prior and trend only)"
+gpr,2026-10,2026-11-01,2026-11-15,2026-11-02 16:31:12.818542,received,"gpr_monthly 2026-10-01: 159.20, change vs prior +2.84, vs 12-period average -15.68 (no consensus feed: compared with prior and trend only)"
+gpr,2026-11,2026-12-01,2026-12-15,2026-12-01 23:42:30.608710,received,"gpr_monthly 2026-11-01: 119.04, change vs prior -40.17, vs 12-period average -56.24 (no consensus feed: compared with prior and trend only)"
 imf_cofer,2026-Q2,2026-09-18,2026-10-08,,enter,Enter figures by hand (data/manual/)
 snb,2026-Q3,2026-09-10,2026-09-24,,enter,Check the publisher's release
 us_cpi,2026-07,2026-08-09,2026-08-16,2026-10-08 20:55:51.969276,received,"us_cpi_mirror 2026-07-01: 333.92, +3.5% y/y (prior +3.9%) (no consensus feed: compared with prior and trend only)"
