@@ -1054,4 +1054,7 @@ us_payrolls,2026-08-01,2026-09-07,159015.0,https://fred.stlouisfed.org/graph/fre
 us_payrolls,2026-08-01,2026-11-06,159068.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,2026-11-06
 us_payrolls,2026-09-01,2026-10-07,159044.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,2026-10-08
 us_payrolls,2026-09-01,2026-11-06,159128.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,2026-11-06
+us_payrolls,2026-09-01,2026-12-04,159071.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,2026-12-04
 us_payrolls,2026-10-01,2026-11-07,159293.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,2026-11-06
+us_payrolls,2026-10-01,2026-12-04,159215.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,2026-12-04
+us_payrolls,2026-11-01,2026-12-07,159209.0,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS,2026-12-04
