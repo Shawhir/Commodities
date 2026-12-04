@@ -8,3 +8,5 @@ gold_4000_weekly:USD:failed:2026-11-06,2026-11-07
 gold_4000_weekly:USD:confirmed:2026-11-12,2026-11-14
 gold_4000_weekly:USD:confirmed:2026-11-13,2026-11-14
 gold_jun26_low:USD:confirmed:2026-11-30,2026-12-03
+gold_jun26_low:CHF:confirmed:2026-11-30,2026-12-04
+gold_stretch_10y_p90:CHF:confirmed:2026-11-30,2026-12-04
