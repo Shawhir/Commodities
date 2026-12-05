@@ -9329,3 +9329,4 @@ vix_fred,2026-11-27,2026-11-28,23.81,https://fred.stlouisfed.org/graph/fredgraph
 vix_fred,2026-11-30,2026-12-01,21.96,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-12-01
 vix_fred,2026-12-01,2026-12-02,19.26,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-12-03
 vix_fred,2026-12-02,2026-12-03,18.38,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-12-04
+vix_fred,2026-12-03,2026-12-04,18.46,https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,2026-12-05
