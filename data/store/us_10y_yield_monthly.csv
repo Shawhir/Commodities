@@ -882,3 +882,4 @@ us_10y_yield_monthly,2026-07-01,2026-08-01,4.6,https://raw.githubusercontent.com
 us_10y_yield_monthly,2026-08-01,2026-09-01,4.68,https://raw.githubusercontent.com/datasets/bond-yields-us-10y/main/data/monthly.csv,2026-10-08
 us_10y_yield_monthly,2026-09-01,2026-10-01,4.99,https://raw.githubusercontent.com/datasets/bond-yields-us-10y/main/data/monthly.csv,2026-11-01
 us_10y_yield_monthly,2026-10-01,2026-11-01,5.13,https://raw.githubusercontent.com/datasets/bond-yields-us-10y/main/data/monthly.csv,2026-12-01
+us_10y_yield_monthly,2026-11-01,2026-12-01,4.97,https://raw.githubusercontent.com/datasets/bond-yields-us-10y/main/data/monthly.csv,2026-12-07
