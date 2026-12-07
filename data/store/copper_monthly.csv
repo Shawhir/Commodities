@@ -408,6 +408,7 @@ copper_monthly,2025-02-01,2025-03-20,9330.975,https://fred.stlouisfed.org/graph/
 copper_monthly,2025-03-01,2025-04-20,9735.823333333332,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-09
 copper_monthly,2025-03-01,2026-10-26,9735.823333333334,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-26
 copper_monthly,2025-04-01,2025-05-20,9172.69590909091,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-09
+copper_monthly,2025-04-01,2026-12-07,9172.6959090909,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-12-07
 copper_monthly,2025-05-01,2025-06-20,9531.200909090909,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-09
 copper_monthly,2025-06-01,2025-07-20,9835.068095238095,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-09
 copper_monthly,2025-07-01,2025-08-20,9770.580434782609,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-09
@@ -425,3 +426,4 @@ copper_monthly,2026-06-01,2026-07-20,13552.04090909091,https://fred.stlouisfed.o
 copper_monthly,2026-07-01,2026-08-20,13542.82086956522,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-09
 copper_monthly,2026-08-01,2026-09-20,14331.26476190476,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-26
 copper_monthly,2026-09-01,2026-10-20,14473.05590909091,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-10-26
+copper_monthly,2026-10-01,2026-11-20,14507.9736363636,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCOPPUSDM,2026-12-07

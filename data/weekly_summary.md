@@ -177,13 +177,13 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 |---|---|---|
 | breakeven_10y | 2026-12 | ok |
 | brent_monthly | 2026-11 | ok |
-| cb_gold_imf | 2026-10 | ok |
+| cb_gold_imf | 2026-11 | ok |
 | cftc_cot | 2026-12 | ok |
 | ch_10y_yield | 2026-10 | ok |
 | ch_cpi_yoy | 2025-04 | ok |
 | ch_cpi_yoy_snb | 2026-10 | ok |
 | chf_3m_rate | 2026-10 | ok |
-| copper_monthly | 2026-09 | stale (97 days) |
+| copper_monthly | 2026-10 | stale (67 days) |
 | dollar_broad | 2026-11 | ok |
 | fed_funds_eff | 2026-12 | ok |
 | fed_target_upper | 2026-10 | ok |
@@ -208,7 +208,7 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | res_exgold_us | 2026-09 | ok |
 | silver_fut_daily | 2026-12 | ok |
 | silver_spot_daily | - | never succeeded |
-| trade_ch_exports | 2026-09 | ok |
+| trade_ch_exports | 2026-10 | ok |
 | trade_hk_to_cn | 2026-07 | stale (159 days) |
 | trade_in_imports | 2026-08 | ok |
 | us_10y_yield_monthly | 2026-11 | ok |
@@ -221,7 +221,7 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | us_deficit_gdp | 2025-01 | stale (705 days) |
 | us_m2 | 2026-10 | stale (67 days) |
 | us_payrolls | 2026-11 | ok |
-| us_recession | 2026-10 | ok |
+| us_recession | 2026-11 | ok |
 | us_tbill_3m | 2026-11 | ok |
 | us_unemployment | 2026-11 | ok |
 | usdchf_daily | 2026-11 | ok |
