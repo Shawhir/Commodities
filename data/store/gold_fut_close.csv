@@ -6595,3 +6595,4 @@ gold_fut_close,2026-12-02,2026-12-03,3679.5,https://query2.finance.yahoo.com/v8/
 gold_fut_close,2026-12-03,2026-12-04,3770.89990234375,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1796449859&interval=1d&events=history,2026-12-04
 gold_fut_close,2026-12-04,2026-12-05,3783.300048828125,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1796566311&interval=1d&events=history,2026-12-05
 gold_fut_close,2026-12-07,2026-12-08,3784.800048828125,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1796833988&interval=1d&events=history,2026-12-08
+gold_fut_close,2026-12-08,2026-12-09,3797.10009765625,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1796928551&interval=1d&events=history,2026-12-09

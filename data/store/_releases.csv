@@ -28,7 +28,7 @@ cn_pmi,2026-10,2026-10-30,2026-11-01,,enter,Enter figures by hand (data/manual/)
 cn_pmi,2026-11,2026-11-29,2026-12-01,,enter,Enter figures by hand (data/manual/)
 fomc,2026-09-16,2026-09-16,2026-09-16,2026-10-08 21:46:05.818621,happened,fed_target_upper: 3.75% to 3.75% (+0 bp)
 fomc,2026-10-28,2026-10-28,2026-10-28,2026-10-28 18:31:10.291537,happened,fed_target_upper: 4.00% to 4.00% (+0 bp)
-fomc,2026-12-09,2026-12-09,2026-12-09,,due,
+fomc,2026-12-09,2026-12-09,2026-12-09,2026-12-09 18:49:23.340872,happened,fed_target_upper: 4.00% to 4.00% (+0 bp)
 gpr,2026-07,2026-08-01,2026-08-15,2026-10-08 21:39:54.357959,received,"gpr_monthly 2026-07-01: 167.87, change vs prior -10.13, vs 12-period average -1.84 (no consensus feed: compared with prior and trend only)"
 gpr,2026-08,2026-09-01,2026-09-15,2026-10-08 21:39:54.357959,received,"gpr_monthly 2026-08-01: 125.75, change vs prior -42.94, vs 12-period average -47.69 (no consensus feed: compared with prior and trend only)"
 gpr,2026-09,2026-10-01,2026-10-15,2026-10-08 21:39:54.357959,received,"gpr_monthly 2026-09-01: 156.37, change vs prior +30.62, vs 12-period average -16.05 (no consensus feed: compared with prior and trend only)"
