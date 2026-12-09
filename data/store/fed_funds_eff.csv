@@ -26454,3 +26454,6 @@ fed_funds_eff,2026-12-01,2026-12-02,3.89,https://fred.stlouisfed.org/graph/fredg
 fed_funds_eff,2026-12-02,2026-12-03,3.89,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,2026-12-04
 fed_funds_eff,2026-12-03,2026-12-04,3.89,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,2026-12-05
 fed_funds_eff,2026-12-04,2026-12-05,3.89,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,2026-12-08
+fed_funds_eff,2026-12-05,2026-12-06,3.89,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,2026-12-09
+fed_funds_eff,2026-12-06,2026-12-07,3.89,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,2026-12-09
+fed_funds_eff,2026-12-07,2026-12-08,3.89,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF,2026-12-09
