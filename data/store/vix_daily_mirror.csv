@@ -9335,3 +9335,5 @@ vix_daily_mirror,2026-12-02,2026-12-08,18.21,https://raw.githubusercontent.com/d
 vix_daily_mirror,2026-12-03,2026-12-03,18.46,https://raw.githubusercontent.com/datasets/finance-vix/main/data/vix-daily.csv,2026-12-05
 vix_daily_mirror,2026-12-04,2026-12-04,21.67,https://raw.githubusercontent.com/datasets/finance-vix/main/data/vix-daily.csv,2026-12-06
 vix_daily_mirror,2026-12-07,2026-12-07,23.26,https://raw.githubusercontent.com/datasets/finance-vix/main/data/vix-daily.csv,2026-12-08
+vix_daily_mirror,2026-12-08,2026-12-08,21.83,https://raw.githubusercontent.com/datasets/finance-vix/main/data/vix-daily.csv,2026-12-10
+vix_daily_mirror,2026-12-09,2026-12-09,20.73,https://raw.githubusercontent.com/datasets/finance-vix/main/data/vix-daily.csv,2026-12-10

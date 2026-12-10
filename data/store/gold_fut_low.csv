@@ -6598,3 +6598,4 @@ gold_fut_low,2026-12-03,2026-12-04,3662.89990234375,https://query2.finance.yahoo
 gold_fut_low,2026-12-04,2026-12-05,3653.60009765625,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1796566311&interval=1d&events=history,2026-12-05
 gold_fut_low,2026-12-07,2026-12-08,3771.60009765625,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1796833988&interval=1d&events=history,2026-12-08
 gold_fut_low,2026-12-08,2026-12-09,3778.89990234375,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1796928551&interval=1d&events=history,2026-12-09
+gold_fut_low,2026-12-09,2026-12-10,3740.0,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1797021887&interval=1d&events=history,2026-12-10

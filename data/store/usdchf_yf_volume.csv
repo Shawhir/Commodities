@@ -5988,3 +5988,4 @@ usdchf_yf_volume,2026-12-03,2026-12-04,0.0,https://query2.finance.yahoo.com/v8/f
 usdchf_yf_volume,2026-12-04,2026-12-05,0.0,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1796566311&interval=1d&events=history,2026-12-05
 usdchf_yf_volume,2026-12-07,2026-12-08,0.0,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1796833988&interval=1d&events=history,2026-12-08
 usdchf_yf_volume,2026-12-08,2026-12-09,0.0,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1796928551&interval=1d&events=history,2026-12-09
+usdchf_yf_volume,2026-12-09,2026-12-10,0.0,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1797021887&interval=1d&events=history,2026-12-10
