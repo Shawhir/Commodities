@@ -22,7 +22,7 @@ cftc_cot,2026-11-10,2026-11-13,2026-11-16,2026-11-16 22:33:08.883541,received,"c
 cftc_cot,2026-11-17,2026-11-20,2026-11-23,2026-11-20 20:45:23.575922,received,"cftc_gold_mm_net 2026-11-17: 102,942.00, change vs prior -9,399.00, vs 12-period average -17,150.67 (no consensus feed: compared with prior and trend only)"
 cftc_cot,2026-11-24,2026-11-27,2026-11-30,2026-12-01 03:14:06.618445,received,"cftc_gold_mm_net 2026-11-24: 101,411.00, change vs prior -1,531.00, vs 12-period average -15,197.92 (no consensus feed: compared with prior and trend only)"
 cftc_cot,2026-12-01,2026-12-04,2026-12-07,2026-12-04 21:13:28.313022,received,"cftc_gold_mm_net 2026-12-01: 92,294.00, change vs prior -9,117.00, vs 12-period average -21,368.25 (no consensus feed: compared with prior and trend only)"
-cftc_cot,2026-12-08,2026-12-11,2026-12-14,,due,
+cftc_cot,2026-12-08,2026-12-11,2026-12-14,2026-12-11 21:52:32.194613,received,"cftc_gold_mm_net 2026-12-08: 98,851.00, change vs prior +6,557.00, vs 12-period average -11,254.75 (no consensus feed: compared with prior and trend only)"
 cn_pmi,2026-08,2026-08-30,2026-09-01,,enter,Enter figures by hand (data/manual/)
 cn_pmi,2026-09,2026-09-29,2026-10-01,,enter,Enter figures by hand (data/manual/)
 cn_pmi,2026-10,2026-10-30,2026-11-01,,enter,Enter figures by hand (data/manual/)

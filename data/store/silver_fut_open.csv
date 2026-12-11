@@ -6614,3 +6614,4 @@ silver_fut_open,2026-12-04,2026-12-07,45.58000183105469,https://query2.finance.y
 silver_fut_open,2026-12-07,2026-12-08,45.96500015258789,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1796833988&interval=1d&events=history,2026-12-08
 silver_fut_open,2026-12-08,2026-12-09,44.96500015258789,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1796928551&interval=1d&events=history,2026-12-09
 silver_fut_open,2026-12-09,2026-12-10,45.79999923706055,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1797021887&interval=1d&events=history,2026-12-10
+silver_fut_open,2026-12-10,2026-12-11,45.150001525878906,https://query2.finance.yahoo.com/v8/finance/chart/SI=F?period1=967593600&period2=1797112344&interval=1d&events=history,2026-12-11

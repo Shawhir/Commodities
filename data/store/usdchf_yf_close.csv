@@ -5989,3 +5989,4 @@ usdchf_yf_close,2026-12-04,2026-12-05,0.8528599739074707,https://query2.finance.
 usdchf_yf_close,2026-12-07,2026-12-08,0.8535900115966797,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1796833988&interval=1d&events=history,2026-12-08
 usdchf_yf_close,2026-12-08,2026-12-09,0.8523399829864502,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1796928551&interval=1d&events=history,2026-12-09
 usdchf_yf_close,2026-12-09,2026-12-10,0.8558099865913391,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1797021887&interval=1d&events=history,2026-12-10
+usdchf_yf_close,2026-12-10,2026-12-11,0.853410005569458,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1797112344&interval=1d&events=history,2026-12-11

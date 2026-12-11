@@ -32,9 +32,9 @@ What your rules say and what would change them. Not advice.
 | What | Now | Usually pushes gold | Why |
 |---|---|---|---|
 | US interest rates (the Fed) | raising rates, now 4.00% | down | Gold pays no interest, so higher rates make it less attractive to hold |
-| Interest rates after inflation | 2.90%, up 0.72 points in 6 months | down | This is the return on safe bonds after inflation; when it rises, gold usually struggles |
-| Where markets expect US rates to go | 2-year US yield 4.83%, up 0.72 points in 6 months | down | The 2-year yield moves with what markets expect the Fed to do next; falling expectations usually help gold |
-| Recession warning (yield curve) | 10-year minus 3-month +0.67 points; below zero in 0 of the last 6 months | little effect now | When long rates sit below short rates, a US recession has often followed within 1-2 years; recessions bring rate cuts (good for gold) but can also force selling at first |
+| Interest rates after inflation | 2.88%, up 0.70 points in 6 months | down | This is the return on safe bonds after inflation; when it rises, gold usually struggles |
+| Where markets expect US rates to go | 2-year US yield 4.82%, up 0.70 points in 6 months | down | The 2-year yield moves with what markets expect the Fed to do next; falling expectations usually help gold |
+| Recession warning (yield curve) | 10-year minus 3-month +0.66 points; below zero in 0 of the last 6 months | little effect now | When long rates sit below short rates, a US recession has often followed within 1-2 years; recessions bring rate cuts (good for gold) but can also force selling at first |
 | Swiss interest rates | 10-year Swiss bonds pay 0.51%, up 0.06 points in 6 months; after Swiss inflation -0.48% | little effect now | What a franc saver gives up by holding gold instead of Swiss bonds; low Swiss rates make holding gold cheap in francs |
 | US dollar | up 3.4% in 6 months | down | Gold is priced in dollars; a stronger dollar usually means a lower gold price |
 | War and political risk | higher than 59% of the last 10 years | little effect now | People turn to gold as a safe place in times of conflict; the effect often fades when tensions ease |
@@ -48,7 +48,7 @@ What your rules say and what would change them. Not advice.
 - The main switch is ON, but the warning light is showing: gold is still above a year ago, yet below its 10-month average.
 
 ### Dates to know
-- 2026-12-11 to 2026-12-14: Speculators' positions report (CFTC). Shows how heavily speculators are betting on gold and silver.
+- 2026-12-18 to 2026-12-21: Speculators' positions report (CFTC). Shows how heavily speculators are betting on gold and silver.
 - 2026-12-19 to 2027-01-08: IMF report on central bank reserves. How much of the world's reserves are held in dollars, a slow influence on gold.
 - 2026-12-25 to 2027-01-14: Central bank gold holdings (monthly). Shows which central banks added or sold gold last month. China publishes about the 7th; the IMF collects all of them.
 - 2026-12-30 to 2027-01-01: China factory survey. A guide to Chinese demand for gold jewellery and for silver in industry.
@@ -78,30 +78,30 @@ Counts from history, not a forecast. Each line: how often gold was higher a year
 
 ## Technical picture (daily prices)
 
-**Gold** (to 2026-12-09, COMEX futures, front month (Yahoo Finance)):
-- Momentum gauge (0 to 100): 49. In the middle. Above 70 is often called overbought, below 30 oversold.
-- Short-term trend gauge: pointing up. The short-term trend has pointed up for 4 trading days.
-- Daily range: inside its normal range. Price is inside its normal range for the last 20 days. The range is wide compared with usual, meaning bigger daily swings.
-- 200-day average: 12.9% below. Price is 12.9% below its average of the last 200 trading days ($4,363), a common long-term trend line.
-- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 112 trading days. Traders call this a death cross.
-- Typical daily move: 3.0% a day. The price has been moving about 3.0% a day, more than its usual 1.2%.
-- Past year's range: 29% below the high. Price is 29% below the past year's highest close ($5,318) and 8% above the lowest ($3,515).
-- Trading activity: normal. Futures trading over the last 20 days is 109% of its usual level. The free volume data is patchy, so this is rough.
-- After "Short-term trend gauge pointing up": higher 3 months later in 62% of 3427 days (97 spells), against 63% for all days. For context only.
-- After "Price below its 200-day average": higher 3 months later in 62% of 1743 days (45 spells), against 63% for all days. For context only.
-- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 64% of 1724 days (34 spells), against 63% for all days. For context only.
-
-**Silver** (to 2026-12-09, COMEX futures, front month (Yahoo Finance)):
+**Gold** (to 2026-12-10, COMEX futures, front month (Yahoo Finance)):
 - Momentum gauge (0 to 100): 45. In the middle. Above 70 is often called overbought, below 30 oversold.
 - Short-term trend gauge: pointing up. The short-term trend has pointed up for 5 trading days.
 - Daily range: inside its normal range. Price is inside its normal range for the last 20 days. The range is wide compared with usual, meaning bigger daily swings.
-- 200-day average: 30.4% below. Price is 30.4% below its average of the last 200 trading days ($65), a common long-term trend line.
-- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 102 trading days. Traders call this a death cross.
-- Typical daily move: 4.0% a day. The price has been moving about 4.0% a day, more than its usual 1.7%.
-- Past year's range: 60% below the high. Price is 60% below the past year's highest close ($115) and 14% above the lowest ($40).
+- 200-day average: 14.0% below. Price is 14.0% below its average of the last 200 trading days ($4,356), a common long-term trend line.
+- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 113 trading days. Traders call this a death cross.
+- Typical daily move: 3.1% a day. The price has been moving about 3.1% a day, more than its usual 1.2%.
+- Past year's range: 30% below the high. Price is 30% below the past year's highest close ($5,318) and 7% above the lowest ($3,515).
+- Trading activity: busier. Futures trading over the last 20 days is 113% of its usual level. The free volume data is patchy, so this is rough.
+- After "Short-term trend gauge pointing up": higher 3 months later in 62% of 3427 days (97 spells), against 63% for all days. For context only.
+- After "Price below its 200-day average": higher 3 months later in 62% of 1744 days (45 spells), against 63% for all days. For context only.
+- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 63% of 1725 days (34 spells), against 63% for all days. For context only.
+
+**Silver** (to 2026-12-10, COMEX futures, front month (Yahoo Finance)):
+- Momentum gauge (0 to 100): 41. On the low side of normal. Above 70 is often called overbought, below 30 oversold.
+- Short-term trend gauge: pointing up. The short-term trend has pointed up for 6 trading days.
+- Daily range: inside its normal range. Price is inside its normal range for the last 20 days. The range is wide compared with usual, meaning bigger daily swings.
+- 200-day average: 32.5% below. Price is 32.5% below its average of the last 200 trading days ($65), a common long-term trend line.
+- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 103 trading days. Traders call this a death cross.
+- Typical daily move: 4.1% a day. The price has been moving about 4.1% a day, more than its usual 1.7%.
+- Past year's range: 62% below the high. Price is 62% below the past year's highest close ($115) and 10% above the lowest ($40).
 - After "Short-term trend gauge pointing up": higher 3 months later in 53% of 3493 days (97 spells), against 56% for all days. For context only.
-- After "Price below its 200-day average": higher 3 months later in 60% of 2573 days (65 spells), against 56% for all days. For context only.
-- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 56% of 2613 days (51 spells), against 56% for all days. For context only.
+- After "Price below its 200-day average": higher 3 months later in 60% of 2574 days (65 spells), against 56% for all days. For context only.
+- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 56% of 2614 days (51 spells), against 56% for all days. For context only.
 
 
 # Weekly summary (data to 2026-11)
@@ -181,7 +181,7 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | ch_cpi_yoy | 2025-04 | ok |
 | ch_cpi_yoy_snb | 2026-10 | ok |
 | chf_3m_rate | 2026-10 | ok |
-| copper_monthly | 2026-10 | stale (70 days) |
+| copper_monthly | 2026-10 | stale (71 days) |
 | dollar_broad | 2026-12 | ok |
 | fed_funds_eff | 2026-12 | ok |
 | fed_target_upper | 2026-12 | ok |
@@ -195,29 +195,29 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | manual_reports | - | ok |
 | real_yield_10y | 2026-12 | ok |
 | res_exgold_ch | - | never succeeded |
-| res_exgold_cn | 2026-06 | stale (192 days) |
+| res_exgold_cn | 2026-06 | stale (193 days) |
 | res_exgold_cz | - | never succeeded |
 | res_exgold_de | 2026-09 | ok |
 | res_exgold_in | 2026-09 | ok |
 | res_exgold_jp | 2026-10 | ok |
 | res_exgold_pl | 2026-10 | ok |
-| res_exgold_ru | 2025-11 | stale (404 days) |
+| res_exgold_ru | 2025-11 | stale (405 days) |
 | res_exgold_tr | 2026-10 | ok |
 | res_exgold_us | 2026-09 | ok |
 | silver_fut_daily | 2026-12 | ok |
 | silver_spot_daily | - | never succeeded |
 | trade_ch_exports | 2026-10 | ok |
-| trade_hk_to_cn | 2026-07 | stale (162 days) |
+| trade_hk_to_cn | 2026-07 | stale (163 days) |
 | trade_in_imports | 2026-08 | ok |
 | us_10y_yield_monthly | 2026-11 | ok |
 | us_2y_yield | 2026-12 | ok |
 | us_core_cpi | 2026-11 | ok |
 | us_cpi_fred | 2026-11 | ok |
-| us_cpi_mirror | 2026-10 | stale (70 days) |
+| us_cpi_mirror | 2026-10 | stale (71 days) |
 | us_curve_10y3m | 2026-12 | ok |
-| us_debt_gdp | 2026-04 | stale (253 days) |
-| us_deficit_gdp | 2025-01 | stale (708 days) |
-| us_m2 | 2026-10 | stale (70 days) |
+| us_debt_gdp | 2026-04 | stale (254 days) |
+| us_deficit_gdp | 2025-01 | stale (709 days) |
+| us_m2 | 2026-10 | stale (71 days) |
 | us_payrolls | 2026-11 | ok |
 | us_recession | 2026-11 | ok |
 | us_tbill_3m | 2026-11 | ok |
