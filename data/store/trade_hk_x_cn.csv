@@ -34,3 +34,5 @@ trade_hk_x_cn,2026-04-01,2026-07-14,99.327,https://comtradeapi.un.org/public/v1/
 trade_hk_x_cn,2026-05-01,2026-08-14,65.562,https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=344&period=<month>&cmdCode=7108&flowCode=X&partnerCode=156,2026-10-09
 trade_hk_x_cn,2026-06-01,2026-09-13,78.147,https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=344&period=<month>&cmdCode=7108&flowCode=X&partnerCode=156,2026-10-09
 trade_hk_x_cn,2026-07-01,2026-10-14,75.457,https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=344&period=<month>&cmdCode=7108&flowCode=X&partnerCode=156,2026-10-09
+trade_hk_x_cn,2026-08-01,2026-11-14,77.137,https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=344&period=<month>&cmdCode=7108&flowCode=X&partnerCode=156,2026-12-15
+trade_hk_x_cn,2026-09-01,2026-12-14,94.096,https://comtradeapi.un.org/public/v1/preview/C/M/HS?reporterCode=344&period=<month>&cmdCode=7108&flowCode=X&partnerCode=156,2026-12-15
