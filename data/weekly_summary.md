@@ -78,30 +78,30 @@ Counts from history, not a forecast. Each line: how often gold was higher a year
 
 ## Technical picture (daily prices)
 
-**Gold** (to 2026-12-14, COMEX futures, front month (Yahoo Finance)):
-- Momentum gauge (0 to 100): 41. On the low side of normal. Above 70 is often called overbought, below 30 oversold.
-- Short-term trend gauge: pointing up. The short-term trend has pointed up for 7 trading days.
-- Daily range: inside its normal range. Price is inside its normal range for the last 20 days. The range is wide compared with usual, meaning bigger daily swings.
-- 200-day average: 15.0% below. Price is 15.0% below its average of the last 200 trading days ($4,341), a common long-term trend line.
-- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 115 trading days. Traders call this a death cross.
-- Typical daily move: 3.1% a day. The price has been moving about 3.1% a day, more than its usual 1.2%.
-- Past year's range: 31% below the high. Price is 31% below the past year's highest close ($5,318) and 5% above the lowest ($3,515).
-- Trading activity: normal. Futures trading over the last 20 days is 108% of its usual level. The free volume data is patchy, so this is rough.
-- After "Short-term trend gauge pointing up": higher 3 months later in 62% of 3427 days (97 spells), against 63% for all days. For context only.
-- After "Price below its 200-day average": higher 3 months later in 61% of 1746 days (45 spells), against 63% for all days. For context only.
-- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 63% of 1727 days (34 spells), against 63% for all days. For context only.
-
-**Silver** (to 2026-12-14, COMEX futures, front month (Yahoo Finance)):
-- Momentum gauge (0 to 100): 36. On the low side of normal. Above 70 is often called overbought, below 30 oversold.
+**Gold** (to 2026-12-15, COMEX futures, front month (Yahoo Finance)):
+- Momentum gauge (0 to 100): 46. In the middle. Above 70 is often called overbought, below 30 oversold.
 - Short-term trend gauge: pointing up. The short-term trend has pointed up for 8 trading days.
 - Daily range: inside its normal range. Price is inside its normal range for the last 20 days. The range is wide compared with usual, meaning bigger daily swings.
-- 200-day average: 35.4% below. Price is 35.4% below its average of the last 200 trading days ($65), a common long-term trend line.
-- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 105 trading days. Traders call this a death cross.
-- Typical daily move: 4.3% a day. The price has been moving about 4.3% a day, more than its usual 1.7%.
-- Past year's range: 64% below the high. Price is 64% below the past year's highest close ($115) and 4% above the lowest ($40).
+- 200-day average: 13.7% below. Price is 13.7% below its average of the last 200 trading days ($4,333), a common long-term trend line.
+- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 116 trading days. Traders call this a death cross.
+- Typical daily move: 3.0% a day. The price has been moving about 3.0% a day, more than its usual 1.2%.
+- Past year's range: 30% below the high. Price is 30% below the past year's highest close ($5,318) and 6% above the lowest ($3,515).
+- Trading activity: normal. Futures trading over the last 20 days is 106% of its usual level. The free volume data is patchy, so this is rough.
+- After "Short-term trend gauge pointing up": higher 3 months later in 62% of 3427 days (97 spells), against 63% for all days. For context only.
+- After "Price below its 200-day average": higher 3 months later in 61% of 1747 days (45 spells), against 63% for all days. For context only.
+- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 63% of 1728 days (34 spells), against 63% for all days. For context only.
+
+**Silver** (to 2026-12-15, COMEX futures, front month (Yahoo Finance)):
+- Momentum gauge (0 to 100): 40. On the low side of normal. Above 70 is often called overbought, below 30 oversold.
+- Short-term trend gauge: pointing up. The short-term trend has pointed up for 9 trading days.
+- Daily range: inside its normal range. Price is inside its normal range for the last 20 days. The range is wide compared with usual, meaning bigger daily swings.
+- 200-day average: 33.3% below. Price is 33.3% below its average of the last 200 trading days ($64), a common long-term trend line.
+- 50-day vs 200-day average: 50 below 200. The 50-day average is below the 200-day average, and has been for 106 trading days. Traders call this a death cross.
+- Typical daily move: 4.1% a day. The price has been moving about 4.1% a day, more than its usual 1.7%.
+- Past year's range: 63% below the high. Price is 63% below the past year's highest close ($115) and 7% above the lowest ($40).
 - After "Short-term trend gauge pointing up": higher 3 months later in 53% of 3493 days (97 spells), against 56% for all days. For context only.
-- After "Price below its 200-day average": higher 3 months later in 60% of 2576 days (65 spells), against 56% for all days. For context only.
-- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 56% of 2616 days (51 spells), against 56% for all days. For context only.
+- After "Price below its 200-day average": higher 3 months later in 60% of 2577 days (65 spells), against 56% for all days. For context only.
+- After "50-day average below the 200-day (often called a death cross)": higher 3 months later in 56% of 2617 days (51 spells), against 56% for all days. For context only.
 
 
 # Weekly summary (data to 2026-11)
