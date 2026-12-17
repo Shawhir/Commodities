@@ -6005,3 +6005,4 @@ usdchf_yf_open,2026-12-10,2026-12-11,0.8534299731254578,https://query2.finance.y
 usdchf_yf_open,2026-12-11,2026-12-12,0.8647800087928772,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1797194169&interval=1d&events=history,2026-12-12
 usdchf_yf_open,2026-12-14,2026-12-15,0.8625500202178955,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1797388199&interval=1d&events=history,2026-12-15
 usdchf_yf_open,2026-12-15,2026-12-16,0.8667100071907043,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1797469280&interval=1d&events=history,2026-12-16
+usdchf_yf_open,2026-12-16,2026-12-17,0.8680999875068665,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1797593714&interval=1d&events=history,2026-12-17
