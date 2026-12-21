@@ -35,7 +35,7 @@ What your rules say and what would change them. Not advice.
 | Interest rates after inflation | 2.85%, up 0.67 points in 6 months | down | This is the return on safe bonds after inflation; when it rises, gold usually struggles |
 | Where markets expect US rates to go | 2-year US yield 4.78%, up 0.67 points in 6 months | down | The 2-year yield moves with what markets expect the Fed to do next; falling expectations usually help gold |
 | Recession warning (yield curve) | 10-year minus 3-month +0.60 points; below zero in 0 of the last 6 months | little effect now | When long rates sit below short rates, a US recession has often followed within 1-2 years; recessions bring rate cuts (good for gold) but can also force selling at first |
-| Swiss interest rates | 10-year Swiss bonds pay 0.51%, up 0.06 points in 6 months; after Swiss inflation -0.48% | little effect now | What a franc saver gives up by holding gold instead of Swiss bonds; low Swiss rates make holding gold cheap in francs |
+| Swiss interest rates | 10-year Swiss bonds pay 0.58%, up 0.14 points in 6 months; after Swiss inflation -0.88% | little effect now | What a franc saver gives up by holding gold instead of Swiss bonds; low Swiss rates make holding gold cheap in francs |
 | US dollar | up 3.4% in 6 months | down | Gold is priced in dollars; a stronger dollar usually means a lower gold price |
 | War and political risk | higher than 59% of the last 10 years | little effect now | People turn to gold as a safe place in times of conflict; the effect often fades when tensions ease |
 | Oil price | up 50% in 12 months | either way | Expensive oil raises inflation, which helps gold, but can make the Fed raise rates, which hurts it |
@@ -176,11 +176,11 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | brent_monthly | 2026-11 | stale (50 days) |
 | cb_gold_imf | 2026-11 | ok |
 | cftc_cot | 2026-12 | ok |
-| ch_10y_yield | 2026-10 | stale (81 days) |
+| ch_10y_yield | 2026-11 | ok |
 | ch_cpi_yoy | 2025-04 | ok |
-| ch_cpi_yoy_snb | 2026-10 | stale (81 days) |
+| ch_cpi_yoy_snb | 2026-11 | ok |
 | chf_3m_rate | 2026-11 | ok |
-| copper_monthly | 2026-10 | stale (81 days) |
+| copper_monthly | 2026-11 | ok |
 | dollar_broad | 2026-12 | ok |
 | fed_funds_eff | 2026-12 | ok |
 | fed_target_upper | 2026-12 | ok |
@@ -201,8 +201,8 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | res_exgold_jp | 2026-11 | ok |
 | res_exgold_pl | 2026-11 | ok |
 | res_exgold_ru | 2025-11 | stale (415 days) |
-| res_exgold_tr | 2026-10 | ok |
-| res_exgold_us | 2026-09 | ok |
+| res_exgold_tr | 2026-11 | ok |
+| res_exgold_us | 2026-11 | ok |
 | silver_fut_daily | 2026-12 | ok |
 | silver_spot_daily | - | never succeeded |
 | trade_ch_exports | 2026-10 | ok |
@@ -214,7 +214,7 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | us_cpi_fred | 2026-11 | ok |
 | us_cpi_mirror | 2026-11 | ok |
 | us_curve_10y3m | 2026-12 | ok |
-| us_debt_gdp | 2026-04 | stale (264 days) |
+| us_debt_gdp | 2026-07 | ok |
 | us_deficit_gdp | 2025-01 | stale (719 days) |
 | us_m2 | 2026-10 | stale (81 days) |
 | us_payrolls | 2026-11 | stale (50 days) |
