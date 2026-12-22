@@ -14027,3 +14027,8 @@ usdchf_fred,2026-12-08,2026-12-15,0.855,https://fred.stlouisfed.org/graph/fredgr
 usdchf_fred,2026-12-09,2026-12-16,0.8541,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-14
 usdchf_fred,2026-12-10,2026-12-17,0.8621,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-14
 usdchf_fred,2026-12-11,2026-12-18,0.8616,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-14
+usdchf_fred,2026-12-14,2026-12-21,0.8665,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-22
+usdchf_fred,2026-12-15,2026-12-22,0.8682,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-22
+usdchf_fred,2026-12-16,2026-12-23,0.8732,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-22
+usdchf_fred,2026-12-17,2026-12-24,0.8687,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-22
+usdchf_fred,2026-12-18,2026-12-25,0.8683,https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXSZUS,2026-12-22
