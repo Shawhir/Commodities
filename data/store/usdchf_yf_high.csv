@@ -6012,3 +6012,4 @@ usdchf_yf_high,2026-12-21,2026-12-22,0.8692899942398071,https://query2.finance.y
 usdchf_yf_high,2026-12-22,2026-12-23,0.8672400116920471,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798114208&interval=1d&events=history,2026-12-23
 usdchf_yf_high,2026-12-23,2026-12-24,0.8672199845314026,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798201118&interval=1d&events=history,2026-12-24
 usdchf_yf_high,2026-12-24,2026-12-25,0.8656700253486633,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798286602&interval=1d&events=history,2026-12-25
+usdchf_yf_high,2026-12-25,2026-12-26,0.8639500141143799,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798371335&interval=1d&events=history,2026-12-26
