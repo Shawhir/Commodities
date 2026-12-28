@@ -196,7 +196,7 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | res_exgold_ch | - | never succeeded |
 | res_exgold_cn | 2026-06 | stale (210 days) |
 | res_exgold_cz | - | never succeeded |
-| res_exgold_de | 2026-09 | ok |
+| res_exgold_de | 2026-11 | ok |
 | res_exgold_in | 2026-10 | ok |
 | res_exgold_jp | 2026-11 | ok |
 | res_exgold_pl | 2026-11 | ok |
@@ -216,7 +216,7 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | us_curve_10y3m | 2026-12 | ok |
 | us_debt_gdp | 2026-07 | ok |
 | us_deficit_gdp | 2025-01 | stale (726 days) |
-| us_m2 | 2026-10 | stale (88 days) |
+| us_m2 | 2026-11 | ok |
 | us_payrolls | 2026-11 | stale (57 days) |
 | us_recession | 2026-11 | ok |
 | us_tbill_3m | 2026-11 | stale (57 days) |
