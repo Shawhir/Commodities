@@ -14032,3 +14032,7 @@ usdchf_daily,2026-12-15,2026-12-22,0.8682,https://raw.githubusercontent.com/data
 usdchf_daily,2026-12-16,2026-12-23,0.8732,https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv,2026-12-22
 usdchf_daily,2026-12-17,2026-12-24,0.8687,https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv,2026-12-22
 usdchf_daily,2026-12-18,2026-12-25,0.8683,https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv,2026-12-22
+usdchf_daily,2026-12-21,2026-12-28,0.8665,https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv,2026-12-29
+usdchf_daily,2026-12-22,2026-12-29,0.8646,https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv,2026-12-29
+usdchf_daily,2026-12-23,2026-12-30,0.8664,https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv,2026-12-29
+usdchf_daily,2026-12-24,2026-12-31,0.8621,https://raw.githubusercontent.com/datasets/exchange-rates/main/data/daily.csv,2026-12-29

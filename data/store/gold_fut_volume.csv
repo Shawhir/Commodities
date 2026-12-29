@@ -6710,3 +6710,5 @@ gold_fut_volume,2026-12-23,2026-12-25,89293.0,https://query2.finance.yahoo.com/v
 gold_fut_volume,2026-12-24,2026-12-25,89293.0,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1798286602&interval=1d&events=history,2026-12-25
 gold_fut_volume,2026-12-24,2026-12-27,61849.0,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1798458162&interval=1d&events=history,2026-12-27
 gold_fut_volume,2026-12-24,2026-12-28,89293.0,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1798553080&interval=1d&events=history,2026-12-28
+gold_fut_volume,2026-12-24,2026-12-29,65155.0,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1798637199&interval=1d&events=history,2026-12-29
+gold_fut_volume,2026-12-28,2026-12-29,65155.0,https://query2.finance.yahoo.com/v8/finance/chart/GC=F?period1=967593600&period2=1798637199&interval=1d&events=history,2026-12-29
