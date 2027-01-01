@@ -6017,3 +6017,4 @@ usdchf_yf_high,2026-12-25,2026-12-28,0.8660699725151062,https://query2.finance.y
 usdchf_yf_high,2026-12-28,2026-12-29,0.8660100102424622,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798637199&interval=1d&events=history,2026-12-29
 usdchf_yf_high,2026-12-29,2026-12-30,0.8676400184631348,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798720991&interval=1d&events=history,2026-12-30
 usdchf_yf_high,2026-12-30,2026-12-31,0.8690800070762634,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798808301&interval=1d&events=history,2026-12-31
+usdchf_yf_high,2026-12-31,2027-01-01,0.8740500211715698,https://query2.finance.yahoo.com/v8/finance/chart/CHF=X?period1=1070236800&period2=1798896697&interval=1d&events=history,2027-01-01
