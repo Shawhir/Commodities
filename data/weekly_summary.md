@@ -64,7 +64,7 @@ What your rules say and what would change them. Not advice.
 
 ## Weekly-close lines
 
-- **Weekly close below $4,000**: TRIGGERED. Week ending 2026-12-24 closed at $3,647 (-8.8% from $4,000). Lowest weekly close since 2025-11-07: $3,515 (2026-11-20). Weekly closes beyond the line since then: 8. Next stop named if it breaks: $3,500-3,700.
+- **Weekly close below $4,000**: TRIGGERED. Week ending 2026-12-31 closed at $3,597 (-10.1% from $4,000). Lowest weekly close since 2025-11-07: $3,515 (2026-11-20). Weekly closes beyond the line since then: 9. Next stop named if it breaks: $3,500-3,700.
 
 ## What happened after setups like this
 
@@ -173,58 +173,58 @@ _Descriptive, not predictive. This tool does not forecast prices or give instruc
 | Source | Latest month | Status |
 |---|---|---|
 | breakeven_10y | 2026-12 | ok |
-| brent_monthly | 2026-11 | stale (61 days) |
+| brent_monthly | 2026-11 | stale (62 days) |
 | cb_gold_imf | 2026-11 | ok |
 | cftc_cot | 2026-12 | last attempt failed |
 | ch_10y_yield | 2026-11 | ok |
 | ch_cpi_yoy | 2025-04 | ok |
 | ch_cpi_yoy_snb | 2026-11 | ok |
 | chf_3m_rate | 2026-11 | ok |
-| copper_monthly | 2026-11 | stale (61 days) |
+| copper_monthly | 2026-11 | stale (62 days) |
 | dollar_broad | 2026-12 | ok |
 | fed_funds_eff | 2026-12 | ok |
 | fed_target_upper | 2026-12 | ok |
 | gld_holdings | 2026-12 | ok |
 | gold_fut_daily | 2026-12 | ok |
 | gold_spot_daily | - | never succeeded |
-| gold_usd_monthly | 2026-11 | stale (61 days) |
+| gold_usd_monthly | 2026-11 | stale (62 days) |
 | gold_vol | 2026-12 | ok |
 | gpr_daily | 2026-12 | ok |
-| gpr_monthly | 2026-11 | stale (61 days) |
+| gpr_monthly | 2026-11 | stale (62 days) |
 | manual_reports | - | ok |
 | real_yield_10y | 2026-12 | ok |
 | res_exgold_ch | - | never succeeded |
-| res_exgold_cn | 2026-06 | stale (214 days) |
+| res_exgold_cn | 2026-06 | stale (215 days) |
 | res_exgold_cz | - | never succeeded |
 | res_exgold_de | 2026-11 | ok |
 | res_exgold_in | 2026-10 | ok |
 | res_exgold_jp | 2026-11 | ok |
 | res_exgold_pl | 2026-11 | ok |
-| res_exgold_ru | 2025-11 | stale (426 days) |
+| res_exgold_ru | 2025-11 | stale (427 days) |
 | res_exgold_tr | 2026-11 | ok |
 | res_exgold_us | 2026-11 | ok |
 | silver_fut_daily | 2026-12 | ok |
 | silver_spot_daily | - | never succeeded |
 | trade_ch_exports | 2026-10 | ok |
 | trade_hk_to_cn | 2026-09 | ok |
-| trade_in_imports | 2026-08 | stale (153 days) |
-| us_10y_yield_monthly | 2026-11 | stale (61 days) |
+| trade_in_imports | 2026-08 | stale (154 days) |
+| us_10y_yield_monthly | 2026-11 | stale (62 days) |
 | us_2y_yield | 2026-12 | ok |
-| us_core_cpi | 2026-11 | stale (61 days) |
-| us_cpi_fred | 2026-11 | stale (61 days) |
-| us_cpi_mirror | 2026-11 | stale (61 days) |
+| us_core_cpi | 2026-11 | stale (62 days) |
+| us_cpi_fred | 2026-11 | stale (62 days) |
+| us_cpi_mirror | 2026-11 | stale (62 days) |
 | us_curve_10y3m | 2026-12 | ok |
 | us_debt_gdp | 2026-07 | ok |
-| us_deficit_gdp | 2025-01 | stale (730 days) |
-| us_m2 | 2026-11 | stale (61 days) |
-| us_payrolls | 2026-11 | stale (61 days) |
+| us_deficit_gdp | 2025-01 | stale (731 days) |
+| us_m2 | 2026-11 | stale (62 days) |
+| us_payrolls | 2026-11 | stale (62 days) |
 | us_recession | 2026-11 | ok |
-| us_tbill_3m | 2026-11 | stale (61 days) |
-| us_unemployment | 2026-11 | stale (61 days) |
+| us_tbill_3m | 2026-11 | stale (62 days) |
+| us_unemployment | 2026-11 | stale (62 days) |
 | usdchf_daily | 2026-12 | ok |
 | usdchf_fred | 2026-12 | ok |
-| usdchf_monthly | 2026-11 | stale (61 days) |
-| usdchf_yahoo_daily | 2026-12 | ok |
+| usdchf_monthly | 2026-11 | stale (62 days) |
+| usdchf_yahoo_daily | 2027-01 | ok |
 | vix_daily_mirror | 2026-12 | ok |
 | vix_fred | 2026-12 | ok |
-| wti_monthly | 2026-11 | stale (61 days) |
+| wti_monthly | 2026-11 | stale (62 days) |
